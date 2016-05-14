@@ -1,7 +1,7 @@
 ->Crafting Recipe for Item Cube
-`	PPP	P=Plank`
-	`PCP	C=Chest`
-	`PPP`
+> `	PPP	P=Plank`
+> 	`PCP	C=Chest`
+> 	`PPP`
 
 	-9 slots	
 	
