@@ -19,5 +19,5 @@
 	
 	-27 slots
 	-2 Ender chests when crafting
-	-Ender chest pairs are connected to each other.
+	-Ender chest pairs are connected to each other. Players can access the same inventory.
  master
