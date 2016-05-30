@@ -1,5 +1,7 @@
 Welcome to the TwosideKeeper wiki!
 
+**5/30/16 Update:** [How to Craft Portable Workbenches](https://github.com/sigonasr2/TwosideKeeper/wiki/Portable-Workbench)
+
 **5/27/16 Update:** 
 
 * [Hardened Armor](https://github.com/sigonasr2/TwosideKeeper/wiki/Hardened-Armor)
