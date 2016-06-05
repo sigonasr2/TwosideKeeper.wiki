@@ -28,6 +28,12 @@
 
 ## **Scroll List**
 
-(Minimum Lv4) - Scroll of Inferior Tool
+Scroll of Inferior Tool
+* **Min. Requirement:** Lv4
 * **Description:** Creates an inferior Tool
 * **Result:** Golden Shovel (1 Durability)
+
+Scroll of Delayed Heal Wound
+* **Min. Requirement:** Lv5
+* **Description:** Heals six health after a short delay.
+* **Result:** ???
