@@ -15,3 +15,10 @@ Dig types of Grass/Dirt/Sand/Clay in order to obtain experience.
 
 
 > [11:39 PM] Aristocrat: for reference DIGGING_DIAMOND_CHANCE is 10000
+
+# Job Values
+
+Dirt
+**Provides 0.001 experience**
+
+_Note that job values listed assume you have 100% potential. Actual results vary based on your actual potential._
