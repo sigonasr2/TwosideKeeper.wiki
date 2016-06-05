@@ -1,4 +1,4 @@
-Welcome to the TwosideKeeper wiki!
+Welcome to the TwosideKeeper wiki! The sidebar has a separate section related to Aristo's Job Plugin. Feel free to browse those for more information on them. _They are incomplete, so editing them as we learn more would be nice._
 
 **5/30/16 Update:** [How to Craft Portable Workbenches](https://github.com/sigonasr2/TwosideKeeper/wiki/Portable-Workbench)
 
