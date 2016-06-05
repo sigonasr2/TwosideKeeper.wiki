@@ -2,9 +2,9 @@
 
 To see all available jobs, simply use **/jobs list**.
 
-To join a job, use the command **/jobs join <name>**, inserting the name of the job you want to join.
+To join a job, use the command **/jobs learn <name>**, inserting the name of the job you want to join.
 
-To leave a job, use the command **/jobs leave <name>**, inserting the name of the job you want to join.
+To leave a job, use the command **/jobs leave <name>**, inserting the name of the job you want to leave.
 
 While there is no limit to how many jobs you can work in, be aware **Job Potential** is split among all jobs. (See notes below.)
 
