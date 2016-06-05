@@ -4,4 +4,4 @@ Mine stone/ores to gain experience.
 
 # Job Perks
 
-_None Yet (To Be Developed!)_
+Ability to detect nearby ores.
