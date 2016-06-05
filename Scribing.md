@@ -25,3 +25,9 @@
 > [10:23 PM] Aristocrat: so pray to RNGesus
 
 > [10:23 PM] Aristocrat: there's another scroll that gives you resistance 5 and strength 5 for 10 seconds but sets your HP to 1
+
+## **Scroll List**
+
+(Minimum Lv4) - Scroll of Inferior Tool
+* **Description:** Creates an inferior Tool
+* **Result:** Golden Shovel (1 Durability)
