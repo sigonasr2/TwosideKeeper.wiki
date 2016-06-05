@@ -23,4 +23,9 @@ Dig types of Grass/Dirt/Sand/Clay in order to obtain experience.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Provides 0.001 experience
 
+**Gravel**
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; Provides 0.001 experience
+
 _Note that job values listed assume you have 100% potential. Actual results vary based on your actual potential._
