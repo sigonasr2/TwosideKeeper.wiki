@@ -30,10 +30,12 @@
 
 Scroll of Inferior Tool
 * **Min. Requirement:** Lv4
+* **EXP Cost:** 7 Levels
 * **Description:** Creates an inferior Tool
 * **Result:** Golden Shovel (1 Durability)
 
 Scroll of Delayed Heal Wound
 * **Min. Requirement:** Lv5
+* **EXP Cost:** 10 Levels
 * **Description:** Heals six health after a short delay.
 * **Result:** ???
