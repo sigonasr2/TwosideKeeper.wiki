@@ -18,7 +18,7 @@ Dig types of Grass/Dirt/Sand/Clay in order to obtain experience.
 
 # Job Values
 
-Dirt
+**Dirt**
 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Provides 0.001 experience**
