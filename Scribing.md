@@ -17,7 +17,11 @@
 > [10:21 PM] Aristocrat: not as good as potions but it's instant and stacks to 64
 
 > [10:22 PM] Aristocrat: one of the endgame scrolls is an escape scroll
+
 > [10:22 PM] Aristocrat: it'll immediately teleport you somewhere on the surface
+
 > [10:22 PM] Aristocrat: it does check if the location is empty but doesn't check for lava underneath or fall damage taken
+
 > [10:23 PM] Aristocrat: so pray to RNGesus
+
 > [10:23 PM] Aristocrat: there's another scroll that gives you resistance 5 and strength 5 for 10 seconds but sets your HP to 1
