@@ -1,1 +1,0 @@
-This list will attempt to be all the notes taken on how Aristo's plugin mechanics work.
