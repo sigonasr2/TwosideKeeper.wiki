@@ -44,4 +44,4 @@ Scroll of Power
 * **Min. Requirement:** Lv7
 * **EXP Cost:** 8 Levels
 * **Description:** This scroll glows ominously.
-* **Result:** *Enderman sound plays* Strength II for 10 seconds.
+* **Result:** (*Enderman sound plays*) Strength II for 10 seconds.
