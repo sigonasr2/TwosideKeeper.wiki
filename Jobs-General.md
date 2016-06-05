@@ -10,7 +10,7 @@ While there is no limit to how many jobs you can work in, be aware **Job Potenti
 
 ## Job Potential
 
-You level your job by working it, doing things related to the job. Mining requires mining blocks, farming requires farming plants, etc. You gain experience based on your **Potential**. You can see your job potentials with **/jobs**.
+You level your job by doing things related to the job. Mining requires mining blocks, farming requires farming plants, etc. You gain experience based on your **Potential**. You can see your job potentials with **/jobs**.
 
 ![](http://i.imgur.com/t5XWV24.png)
 
