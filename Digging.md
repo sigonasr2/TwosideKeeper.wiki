@@ -1,6 +1,6 @@
 # Job Description
 
-Dig types of Dirt/Sand/Clay in order to obtain experience.
+Dig types of Grass/Dirt/Sand/Clay in order to obtain experience.
 
 # Job Perks
 
