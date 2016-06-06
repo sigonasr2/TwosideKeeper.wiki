@@ -16,6 +16,10 @@ Dig types of Grass/Dirt/Sand/Clay in order to obtain experience.
 
 > [11:39 PM] Aristocrat: for reference DIGGING_DIAMOND_CHANCE is 10000
 
+**Confirmed drops:**
+
+* Gold Nugget (~1 out of 2000 chance)
+
 # Job Values
 
 **Dirt**: &nbsp;&nbsp;&nbsp;&nbsp; _Provides 0.001 experience_
