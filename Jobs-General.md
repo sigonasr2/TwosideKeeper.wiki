@@ -1,5 +1,7 @@
 ## General Commands
 
+To see all available information for this plugin, use **/jobs** or **/j**. (__Note that all /jobs commands can be substituted with /j__)
+
 To see all available jobs, simply use **/jobs list**.
 
 To join a job, use the command **/jobs learn <name>**, inserting the name of the job you want to join.
