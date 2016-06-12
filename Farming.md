@@ -6,4 +6,4 @@ Farm crops.
 
 Automatic replanting of crops when farmed.
 
-Small chance to obtain more than one wheat when farming.
+As you level up more in farming, you have a chance to obtain more of a crop when harvesting it.
