@@ -1,0 +1,101 @@
+## Money Commands
+**void givePlayerMoney(Player p, double amt)**
+
+`Gives a player on the server money. amt is provided as standard Dollar currency, (dollars).(cents)`
+* **Player p** - `The player instance to give the money to.`
+* **double amt** - `The money amount to give or take. (Use a negative value to remove money from the player.)`
+
+***
+
+**void givePlayerMoney(String p, double amt)**
+
+`Gives a player on the server money. amt is provided as standard Dollar currency, (dollars).(cents)`
+* **String p** - `The player to give the money to. Since this is a string, you must supply the user's name as is registered on the Minecraft authentication servers. This is case-sensitive.`
+* **double amt** - `The money amount to give or take. (Use a negative value to remove money from the player.)`
+
+***
+
+**double getPlayerMoney(Player p)**
+
+`Retrieves a player's balance from the server.`
+* **Player p** - `The player instance to obtain the balance of.`
+* **Returns:** The requested player's balance. -$1 on error.
+
+***
+
+**double getPlayerMoney(String p)**
+
+`Retrieves a player's balance from the server.`
+* **Player p** - `The player to obtain the balance of. Since this is a string, you must supply the user's name as is registered on the Minecraft authentication servers. This is case-sensitive.`
+* **Returns:** The requested player's balance. -$1 on error.
+
+***
+
+## Bank Commands
+**void givePlayerBankMoney(Player p, double amt)**
+
+`Deposits money into a player's bank account on the server. amt is provided as standard Dollar currency, (dollars).(cents)`
+* **Player p** - `The player instance to give the money to.`
+* **double amt** - `The money amount to give or take. (Use a negative value to remove money from the player's bank account.)`
+
+***
+
+**void givePlayerBankMoney(String p, double amt)**
+
+`Deposits money into a player's bank account on the server. amt is provided as standard Dollar currency, (dollars).(cents)`
+* **Player p** - `The player to give the money to. Since this is a string, you must supply the user's name as is registered on the Minecraft authentication servers. This is case-sensitive.`
+* **double amt** - `The money amount to give or take. (Use a negative value to remove money from the player's bank account.)`
+
+***
+
+**double getPlayerBankMoney(Player p)**
+
+`Retrieves a player's bank balance from the server.`
+* **Player p** - `The player instance to obtain the bank balance of.`
+* **Returns:** The requested player's bank balance. -$1 on error.
+
+***
+
+**double getPlayerBankMoney(String p)**
+
+`Retrieves a player's bank balance from the server.`
+* **Player p** - `The player to obtain the bank balance of. Since this is a string, you must supply the user's name as is registered on the Minecraft authentication servers. This is case-sensitive.`
+* **Returns:** The requested player's bank balance. -$1 on error.
+
+***
+
+## Monster Commands
+
+**Monster spawnAdjustedMonster(MonsterType mt, Location loc)**
+
+`Spawns a new monster with the difficulty automatically tailored to the depth level it is spawned at.`
+* **MonsterType mt** - `The monster type to spawn.`
+* **Location loc** - `The location the spawn will occur at.`
+* **Returns:** - `The newly spawned difficulty-adjusted monster.`
+
+***
+
+**Monster autoAdjustMonster(Monster m)**
+
+`Takes a monster in the world and adjusts the difficulty of it appropriately based on its depth level.`
+* **Monster m** - `The monster to modify.`
+* **Returns:** - `The same monster, but adjusted for difficulty.`
+
+***
+
+**Monster adjustMonsterDifficulty(Monster m, MonsterDifficulty newdiff)**
+
+`Takes a monster in the world and sets the difficulty to a newly defined difficulty.`
+* **Monster m** - `The monster to modify.`
+* **MonsterDifficulty newdiff** - `The new difficulty level this mob will be adjusted to.`
+* **Returns:** - `The same monster, but adjusted for difficulty.`
+
+***
+
+**MonsterDifficulty getMonsterDifficulty(Monster m)**
+
+`Gets the difficulty level of a monster.`
+* **Monster m** - `The monster to check.`
+* **Returns:** - `The difficulty level of the requested monster. `
+
+***
