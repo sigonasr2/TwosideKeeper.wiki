@@ -99,3 +99,11 @@
 * **Returns:** - `The difficulty level of the requested monster. `
 
 ***
+##Friendly Name Commands
+**String getLocalizedItemName(ItemStack i)**
+
+`Converts an Item Stack's name to something even a regular player can understand. Gets rid of nasty enum names.`
+* **ItemStack i** - `The item to check.`
+* **Returns:** - `The player-readable item name, formatted with capital letters after each space and the first letter with the rest of the letters lowercase. (Example: Awkward Potion)`
+
+***
