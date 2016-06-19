@@ -99,6 +99,40 @@
 * **Returns:** - `The difficulty level of the requested monster. `
 
 ***
+##Hardened Item Commands
+**boolean isHardenedItem(ItemStack i)**
+
+`Returns true if the item provided has "Breaks Remaining".`
+* **ItemStack i** - `The item to check.`
+* **Returns:** - `true if the item has "Breaks Remaining".`
+
+***
+
+**int getHardenedItemBreaks(ItemStack i)**
+
+`Returns the number of Breaks Remaining on a Hardened Item.`
+* **ItemStack i** - `The item to check.`
+* **Returns:** - `The number of "Breaks Remaining".`
+
+
+***
+
+**ItemStack breakHardenedItem(ItemStack i)**
+
+`Breaks down a hardened item by 1 break.`
+* **ItemStack i** - `The item to check.`
+* **Returns:** - `The item with 1 less break remaining. Note this function does not handle the actual breaking of the item, just reduces the number by 1.`
+
+
+***
+##Spleef Commands
+**boolean isPlayingSpleef(Player p)**
+
+`Returns true if the player mentioned is currently playing a spleef game.`
+* **Player p** - `The player to check.`
+* **Returns:** - `true if the player is playing or is registered in a spleef game (Registered players include players out of a game that is still in progress.)`
+
+***
 ##Friendly Name Commands
 **String getLocalizedItemName(ItemStack i)**
 
