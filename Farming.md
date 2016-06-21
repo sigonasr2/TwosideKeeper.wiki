@@ -7,3 +7,9 @@ Farm crops.
 Automatic replanting of crops when farmed.
 
 As you level up more in farming, you have a chance to obtain more of a crop when harvesting it.
+
+You receive more loot when slaying animals. (Babies don't count.)
+
+You can use a hoe to check on when an animal grows up or when they can breed.
+
+You can revitalize dirt and cobblestone blocks with seeds to turn them into grass of mossy cobblestone.
