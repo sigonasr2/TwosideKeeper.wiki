@@ -123,6 +123,24 @@
 * **ItemStack i** - `The item to check.`
 * **Returns:** - `The item with 1 less break remaining. Note this function does not handle the actual breaking of the item, just reduces the number by 1.`
 
+***
+
+**ItemStack breakHardenedItem(ItemStack i, Player p)**
+
+`Breaks down a hardened item by 1 break. Also announces to a player when the item is close to breaking.`
+* **ItemStack i** - `The item to check.`
+* **Player p** - `The player to send a message to.`
+* **Returns:** - `The item with 1 less break remaining. Note this function does not handle the actual breaking of the item, just reduces the number by 1.`
+
+***
+##Combat Commands
+**double getModifiedDamage(double dmg_amt, LivingEntity p)**
+
+`Returns the new amount of damage that will be dealt.`
+* **double dmg_amt** - `The damage to calculate reduction for.`
+* **LivingEntity p** - `The player/entity to calculate the damage for.`
+* **Returns:** - `The modified amount of damage that should be dealt. Note this function does not handle the actual damage dealing, it simply gives you the new calculated value.`
+
 
 ***
 ##Spleef Commands
