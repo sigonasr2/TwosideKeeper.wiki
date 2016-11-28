@@ -4,10 +4,10 @@ No spaces required when entering icon names. If you would like a custom icon, se
 Here are example images of the process and result:
 
 
-Making of: http://i.imgur.com/2PeYDjk.png
+**Making of:** http://i.imgur.com/2PeYDjk.png
 
 
-Resulting icon: http://i.imgur.com/QguSaUT.png
+**Resulting icon:** http://i.imgur.com/QguSaUT.png
 
 
 
