@@ -2,8 +2,14 @@ Now that the dynmap plugin exists on the server, I have allowed a method for pla
 No spaces required when entering icon names. If you would like a custom icon, send it to me and I will make it available.
 
 Here are example images of the process and result:
+
+
 Making of: http://i.imgur.com/2PeYDjk.png
+
+
 Resulting icon: http://i.imgur.com/QguSaUT.png
+
+
 
 To remove a landmark or icon from the world, simply delete the sign you created for it.
 
